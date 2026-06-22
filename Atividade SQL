@@ -1,0 +1,282 @@
+ATV1
+SELECT SUM(Quantity) AS SomaTotal
+FROM OrderDetails;
+
+
+ATV2
+SELECT SUM(Quantity) AS SomaTotal
+FROM OrderDetails
+WHERE ProductID > 10;
+
+
+ATV3
+SELECT SUM(Quantity) AS SomaTotal
+FROM OrderDetails
+WHERE OrderID<100;
+
+
+ATV4
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID %2 = 0
+
+
+ATV5
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID =200
+
+
+ATV6
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID BETWEEN 5 AND 15
+
+
+ATV7
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity > 20
+
+
+ATV8
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID %2 !=0
+
+
+ATV9
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID %5=0
+
+
+ATV10
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID BETWEEN 50 AND 100
+
+
+ATV11
+SELECT SUM(Quantity) AS SomaTotal
+FROM OrderDetails
+WHERE Quantity > 15;
+
+
+ATV12
+SELECT SUM(Quantity > 15) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID=3 AND ProductID=6 AND ProductID=9
+
+
+ATV13
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID LIKE '%0'
+
+
+ATV14
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID > 20
+
+
+ATV15
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID< 20
+
+
+ATV16
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity BETWEEN 10 AND 30
+
+
+ATV17
+SELECT SUM(OrderID) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity %4=0
+
+
+ATV18
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID IN (1,2,3)
+
+
+ATV19
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID > 100
+
+
+ATV20
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID LIKE '1%'
+
+
+ATV21
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID %7=0
+
+
+ATV22
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID LIKE '%5'
+
+
+ATV23
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity < 12
+
+
+ATV24
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID = 300
+
+
+ATV25
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID BETWEEN 15 AND 25
+
+
+ATV26
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID %2 !=0;
+
+ATV27
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID > 50;
+
+
+ATV28
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity BETWEEN 5 AND 20;
+
+
+ATV29
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID < 10
+
+
+ATV30
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID > 100;
+
+
+ATV31
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID IN (2,4,8)
+
+ATV32
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID LIKE '3%'
+
+ATV33
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity %10 = 0;
+
+ATV34
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID > 250;
+
+ATV35
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID LIKE '%6'
+
+ATV36
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID < 50;
+
+ATV37
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID > 30;
+
+ATV38
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID > 400;
+
+ATV39
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID BETWEEN 20 AND 60;
+
+ATV40
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity > 18;
+
+ATV41
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID %9 = 0;
+
+ATV42
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID > 150;
+
+ATV43
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity BETWEEN 25 AND 40;
+
+ATV44
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID > 7;
+
+ATV45
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetail > 400;
+
+ATV46
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID LIKE '%9'
+
+ATV47
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderID %5 = 0;
+
+ATV48
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE Quantity BETWEEN 20 AND 50;
+
+ATV49
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE ProductID < 12;
+
+ATV50
+SELECT SUM(Quantity) AS 'SomaTotal'
+FROM OrderDetails
+WHERE OrderDetailsID BETWEEN 100 AND 300;
+
+
+
+
+
